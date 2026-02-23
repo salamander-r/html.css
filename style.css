@@ -127,19 +127,17 @@ body {
     opacity: 0.8;
 }
 
-/* --- СТИЛІ ДЛЯ ФОРМИ РЕЄСТРАЦІЇ --- */
-
 .auth-form {
     display: flex;
     flex-direction: column;
-    gap: 12px; /* Відстань між полями */
+    gap: 12px;
     margin-bottom: 25px;
 }
 
 .form-input {
     width: 100%;
     background-color: transparent;
-    border: 1px solid #3a3a3c; /* Колір рамки */
+    border: 1px solid #3a3a3c;
     border-radius: 6px;
     padding: 12px 15px;
     color: #ffffff;
@@ -149,15 +147,13 @@ body {
 }
 
 .form-input::placeholder {
-    color: #8a8a8e; /* Колір тексту-підказки */
+    color: #8a8a8e;
 }
 
-/* Коли ви клікаєте на поле, воно підсвічується помаранчевим */
 .form-input:focus {
     border-color: #f27a24;
 }
 
-/* Стилі для контейнера з паролем (щоб іконка ока була всередині) */
 .input-wrapper {
     position: relative;
     display: flex;
@@ -166,7 +162,7 @@ body {
 
 .eye-icon {
     position: absolute;
-    right: 15px; /* Відступ ока від правого краю */
+    right: 15px;
     width: 18px;
     height: 18px;
     fill: #8a8a8e;
@@ -174,17 +170,14 @@ body {
     transition: fill 0.2s;
 }
 
-/* При наведенні миші на око воно стає білим */
 .eye-icon:hover {
     fill: #ffffff;
 }
 
-/* Зменшуємо відступ від усієї форми реєстрації */
 .auth-form {
     margin-bottom: 15px; 
 }
 
-/* Прибираємо зайвий відступ самої кнопки, коли вона всередині форми */
 .auth-form .btn-primary {
     margin-bottom: 0; 
 }
